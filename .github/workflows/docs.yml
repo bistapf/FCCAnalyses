@@ -4,6 +4,7 @@ on:
   push:
     branches:
     - master
+    - doc-layout-tabs
 
 jobs:
   docs:
