@@ -52,6 +52,13 @@ set(INSTALL_SHARE_DIR "${CMAKE_INSTALL_PREFIX}/share" CACHE PATH
 
 #--- Dependencies -------------------------------------------------------------
 
+# Documentation-only build: skip all dependencies below
+if(FCCANALYSES_DOCS_ONLY)
+  find_package(Doxygen REQUIRED)
+  include(cmake/FCCAnalysesDoxygen.cmake)
+  return()
+endif()
+
 find_package(ROOT REQUIRED COMPONENTS ROOTVecOps ROOTDataFrame TMVA TMVAUtils)
 find_package(EDM4HEP REQUIRED)  # will find also podio
 find_package(TBB REQUIRED COMPONENTS tbb)
@@ -125,13 +132,6 @@ if(WITH_ONNX AND BUILD_TESTING) # currently these files are only needed by ONNX-
   endif()
 endif()
 
-
-# Documentation-only build: skip all dependencies below
-if(FCCANALYSES_DOCS_ONLY)
-  find_package(Doxygen REQUIRED)
-  include(cmake/FCCAnalysesDoxygen.cmake)
-  return()
-endif()
 
 
 #--- add CMake infrastructure -------------------------------------------------
