@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796999794040,
+  "lastUpdate": 1796999796382,
   "repoUrl": "https://github.com/bistapf/FCCAnalyses",
   "entries": {
     "Benchmark": [
@@ -5039,6 +5039,76 @@ window.BENCHMARK_DATA = {
             "value": 7.04857611656189,
             "range": "10",
             "unit": "Seconds",
+            "extra": "Analysis path: /Package/examples/data_source/analysis_stage1.py"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "birgit.sylvia.stapf@cern.ch",
+            "name": "Birgit Stapf",
+            "username": "bistapf"
+          },
+          "committer": {
+            "email": "birgit.sylvia.stapf@cern.ch",
+            "name": "Birgit Stapf",
+            "username": "bistapf"
+          },
+          "distinct": true,
+          "id": "67015102a2dd89adec0d8d25bf3b377f10fc4e3d",
+          "message": "doxygen fixes: explicit path for the layout file",
+          "timestamp": "2026-12-11T15:20:46+01:00",
+          "tree_id": "b9942eefda875eea85c20c1da6f268cebe47a32e",
+          "url": "https://github.com/bistapf/FCCAnalyses/commit/67015102a2dd89adec0d8d25bf3b377f10fc4e3d"
+        },
+        "date": 1796999795738,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "nightly | Events processed per second: /Package/examples/FCCee/higgs/mH-recoil/mumu/analysis_stage1.py",
+            "value": 25.889734637108585,
+            "range": "1000",
+            "unit": "Evt/s",
+            "extra": "Analysis path: /Package/examples/FCCee/higgs/mH-recoil/mumu/analysis_stage1.py"
+          },
+          {
+            "name": "nightly | Events processed per second: examples/FCCee/higgs/mH-recoil/ee/analysis_stage1.py",
+            "value": 6.380640865340828,
+            "unit": "Evt/s"
+          },
+          {
+            "name": "nightly | Events processed per second: examples/FCCee/flavour/Bc2TauNu/analysis_B2TauNu_truth.py",
+            "value": 5.584199835638848,
+            "unit": "Evt/s"
+          },
+          {
+            "name": "nightly | Events processed per second: examples/FCCee/test/jet_constituents.py",
+            "value": 6.897928419691254,
+            "unit": "Evt/s"
+          },
+          {
+            "name": "nightly | Events processed per second: examples/FCCee/vertex_lcfiplus/analysis_V0.py",
+            "value": 3.410519571422272,
+            "unit": "Evt/s"
+          },
+          {
+            "name": "nightly | Events processed per second: examples/FCCee/weaver/stage1.py",
+            "value": 1.8159187241568013,
+            "unit": "Evt/s"
+          },
+          {
+            "name": "nightly | Events processed per second: /Package/examples/data_source/stages_source.py",
+            "value": 13.089073269655685,
+            "range": "1000",
+            "unit": "Evt/s",
+            "extra": "Analysis path: /Package/examples/data_source/stages_source.py"
+          },
+          {
+            "name": "nightly | Events processed per second: /Package/examples/data_source/analysis_stage1.py",
+            "value": 14.187262554352236,
+            "range": "1000",
+            "unit": "Evt/s",
             "extra": "Analysis path: /Package/examples/data_source/analysis_stage1.py"
           }
         ]
