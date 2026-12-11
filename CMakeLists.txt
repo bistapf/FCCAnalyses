@@ -28,6 +28,7 @@ set_property(CACHE WITH_ONNX PROPERTY STRINGS AUTO ON OFF)
 option(USE_EXTERNAL_CATCH2 "Link against an external Catch2 v3 static library, otherwise build it locally" ON)
 
 option(FCCANALYSES_DOCUMENTATION "Whether or not to create doxygen doc target." ON)
+option(FCCANALYSES_DOCS_ONLY "Only configure the doxygen doc target, skip all other dependencies." OFF)
 
 set(WITH_PODIO_DATASOURCE ON CACHE STRING "Enable PODIO DataSource")
 set_property(CACHE WITH_PODIO_DATASOURCE PROPERTY STRINGS ON OFF)
@@ -123,6 +124,15 @@ if(WITH_ONNX AND BUILD_TESTING) # currently these files are only needed by ONNX-
     endif()
   endif()
 endif()
+
+
+# Documentation-only build: skip all dependencies below
+if(FCCANALYSES_DOCS_ONLY)
+  find_package(Doxygen REQUIRED)
+  include(cmake/FCCAnalysesDoxygen.cmake)
+  return()
+endif()
+
 
 #--- add CMake infrastructure -------------------------------------------------
 include(cmake/FCCAnalysesFunctions.cmake)

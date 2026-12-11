@@ -11,29 +11,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v4
-    - uses: cvmfs-contrib/github-action-cvmfs@v4
-    - name: Start container
+    - name: Install Doxygen and Graphviz
       run: |
-        docker run -it \
-                   --name CI_container \
-                   -v ${GITHUB_WORKSPACE}:/Package \
-                   -v /cvmfs:/cvmfs:shared \
-                   -d ghcr.io/key4hep/key4hep-images/alma9:latest /bin/bash
+        sudo apt-get update
+        sudo apt-get install -y doxygen graphviz
     - name: Compile Documentation
       run: |
-        docker exec CI_container /bin/bash -c 'cd Package
-          yum install -y graphviz
-          source ./setup.sh
-          mkdir -p build
-          cd build
-          cmake ..
-          make doc'
+        cmake -S . -B build -DFCCANALYSES_DOCS_ONLY=ON
+        cmake --build build --target doc
     - name: Deploy to GitHub Pages
       uses: peaceiris/actions-gh-pages@v4
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
         publish_dir: ./build/doxygen/html
         destination_dir: doc/latest
+
   man:
     runs-on: ubuntu-latest
     steps:
