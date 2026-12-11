@@ -24,9 +24,6 @@
 */
 var menudata={children:[
 {text:"Main Page",url:"index.html"},
-{text:"FCCAnalyses website",url:"^https://fccanalyses.web.cern.ch/"},
-{text:"EDM4hep",url:"^https://cern.ch/edm4hep"},
-{text:"ROOT RDataFrame",url:"^https://root.cern/doc/master/classROOT_1_1RDataFrame.html"},
 {text:"Namespaces",url:"namespaces.html",children:[
 {text:"Namespace List",url:"namespaces.html"},
 {text:"Namespace Members",url:"namespacemembers.html",children:[
