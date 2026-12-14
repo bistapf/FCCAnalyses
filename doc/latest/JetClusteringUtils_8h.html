@@ -11,6 +11,9 @@
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -22,6 +25,7 @@ MathJax.Hub.Config({
 });
 </script>
 <script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -30,9 +34,11 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="FCC-Circle_Main_RGB_Black.png"/></td>
   <td id="projectalign">
    <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
+   <div id="projectbrief">Common framework for FCC analyses</div>
   </td>
  </tr>
  </tbody>
@@ -50,11 +56,27 @@ $(function() { codefold.init(); });
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 $(function() {
-  initMenu('',true,false,'search.php','Search',false);
+  initMenu('',true,false,'search.php','Search',true);
   $(function() { init_search(); });
 });
 </script>
 <div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('JetClusteringUtils_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -76,18 +98,7 @@ $(function() {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_cb7b6eb9215e3f84f34d01fe0347dc1b.html">FCCAnalyses</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Namespaces</a> &#124;
-<a href="#func-members">Functions</a> &#124;
-<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">JetClusteringUtils.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -99,55 +110,12 @@ $(function() {
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for JetClusteringUtils.h:</div>
 <div class="dyncontent">
-<div class="center"><img src="JetClusteringUtils_8h__incl.png" border="0" usemap="#aanalyzers_2dataframe_2FCCAnalyses_2JetClusteringUtils_8h" loading="lazy" alt=""/></div>
-<map name="aanalyzers_2dataframe_2FCCAnalyses_2JetClusteringUtils_8h" id="aanalyzers_2dataframe_2FCCAnalyses_2JetClusteringUtils_8h">
-<area shape="rect" title=" " alt="" coords="806,5,1003,67"/>
-<area shape="rect" title=" " alt="" coords="524,115,653,143"/>
-<area shape="poly" title=" " alt="" coords="803,66,649,113,648,108,808,65"/>
-<area shape="rect" title=" " alt="" coords="677,115,799,143"/>
-<area shape="poly" title=" " alt="" coords="852,67,776,110,774,105,846,68"/>
-<area shape="rect" href="JetClustering_8h.html" title=" " alt="" coords="823,115,986,143"/>
-<area shape="poly" title=" " alt="" coords="906,65,907,101,902,98,903,70"/>
-<area shape="rect" title=" " alt="" coords="1145,266,1312,294"/>
-<area shape="poly" title=" " alt="" coords="1004,39,1089,51,1136,62,1183,77,1228,97,1271,121,1309,152,1341,189,1347,201,1347,212,1335,232,1312,249,1284,263,1283,258,1310,245,1331,229,1342,211,1342,202,1337,192,1305,156,1268,126,1226,101,1181,82,1134,67,1088,56,1004,44"/>
-<area shape="rect" title=" " alt="" coords="1402,115,1506,143"/>
-<area shape="poly" title=" " alt="" coords="1004,50,1384,112,1390,116,1384,116,1383,118,1003,56"/>
-<area shape="rect" title=" " alt="" coords="1265,191,1328,218"/>
-<area shape="poly" title=" " alt="" coords="987,140,1110,161,1248,188,1253,191,1247,191,1247,193,1109,166,986,146"/>
-<area shape="rect" title=" " alt="" coords="5,191,68,218"/>
-<area shape="poly" title=" " alt="" coords="820,142,811,145,701,154,608,158,447,160,287,167,193,176,84,193,82,188,193,171,287,161,447,155,608,153,701,149,811,140,825,141"/>
-<area shape="rect" title=" " alt="" coords="92,191,272,218"/>
-<area shape="poly" title=" " alt="" coords="820,142,811,145,552,170,291,193,288,194,287,188,291,188,551,165,811,140,825,141"/>
-<area shape="rect" title=" " alt="" coords="296,266,492,294"/>
-<area shape="poly" title=" " alt="" coords="820,142,811,145,567,157,418,170,365,180,337,193,331,207,336,223,348,240,365,258,360,256,344,243,331,226,326,207,333,189,363,175,417,165,567,152,811,140,825,141"/>
-<area shape="rect" title=" " alt="" coords="347,191,574,218"/>
-<area shape="poly" title=" " alt="" coords="822,144,556,190,555,185,827,143"/>
-<area shape="poly" title=" " alt="" coords="987,135,1113,154,1168,169,1205,189,1216,202,1223,218,1230,253,1226,250,1218,220,1211,205,1201,193,1166,174,1112,159,987,140"/>
-<area shape="rect" title=" " alt="" coords="797,191,1012,218"/>
-<area shape="poly" title=" " alt="" coords="906,141,907,177,902,173,903,145"/>
-<area shape="rect" title=" " alt="" coords="1036,191,1192,218"/>
-<area shape="poly" title=" " alt="" coords="942,141,1065,185,1060,185,942,146"/>
-<area shape="rect" href="ValenciaPlugin_8h.html" title=" " alt="" coords="598,191,774,218"/>
-<area shape="poly" title=" " alt="" coords="868,143,740,188,739,183,863,144"/>
-<area shape="poly" title=" " alt="" coords="636,219,462,265,460,259,631,219"/>
-<area shape="poly" title=" " alt="" coords="774,215,1132,265,1127,266,773,220"/>
-<area shape="rect" title=" " alt="" coords="600,266,772,294"/>
-<area shape="poly" title=" " alt="" coords="688,217,688,252,684,249,684,221"/>
-</map>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="JetClusteringUtils_8h__incl.svg" width="100%" height="525"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
-<div class="center"><img src="JetClusteringUtils_8h__dep__incl.png" border="0" usemap="#aanalyzers_2dataframe_2FCCAnalyses_2JetClusteringUtils_8hdep" loading="lazy" alt=""/></div>
-<map name="aanalyzers_2dataframe_2FCCAnalyses_2JetClusteringUtils_8hdep" id="aanalyzers_2dataframe_2FCCAnalyses_2JetClusteringUtils_8hdep">
-<area shape="rect" title=" " alt="" coords="158,5,356,67"/>
-<area shape="rect" href="JetClustering_8cc.html" title=" " alt="" coords="5,115,144,160"/>
-<area shape="poly" title=" " alt="" coords="191,74,116,117,113,112,186,76"/>
-<area shape="rect" href="JetClusteringUtils_8cc.html" title=" " alt="" coords="168,115,347,160"/>
-<area shape="poly" title=" " alt="" coords="259,81,259,116,255,113,255,85"/>
-<area shape="rect" href="JetConstituentsUtils_8cc.html" title=" " alt="" coords="372,115,567,160"/>
-<area shape="poly" title=" " alt="" coords="336,71,426,114,420,115,335,77"/>
-</map>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="JetClusteringUtils_8h__dep__incl.svg" width="572" height="166"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="JetClusteringUtils_8h_source.html">Go to the source code of this file.</a></p>
@@ -215,10 +183,22 @@ Variables</h2></td></tr>
 <tr class="memdesc:a8cb30991db6727e0c230bbe84b7dacfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum number of d_{n, n+1} that are kept in FCCAnalysesJet.  <br /></td></tr>
 </table>
 </div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- HTML footer for doxygen 1.9.8-->
 <!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0
-</small></address>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_cb7b6eb9215e3f84f34d01fe0347dc1b.html">FCCAnalyses</a></li><li class="navelem"><a href="JetClusteringUtils_8h.html">JetClusteringUtils.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
 </body>
 </html>

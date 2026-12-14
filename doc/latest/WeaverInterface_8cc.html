@@ -11,6 +11,9 @@
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -22,6 +25,7 @@ MathJax.Hub.Config({
 });
 </script>
 <script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -30,9 +34,11 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="FCC-Circle_Main_RGB_Black.png"/></td>
   <td id="projectalign">
    <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
+   <div id="projectbrief">Common framework for FCC analyses</div>
   </td>
  </tr>
  </tbody>
@@ -50,11 +56,27 @@ $(function() { codefold.init(); });
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 $(function() {
-  initMenu('',true,false,'search.php','Search',false);
+  initMenu('',true,false,'search.php','Search',true);
   $(function() { init_search(); });
 });
 </script>
 <div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('WeaverInterface_8cc.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -76,12 +98,6 @@ $(function() {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_1233bc0a3e869c10318208e4553a4fcb.html">addons</a></li><li class="navelem"><a href="dir_07c81203795ae4b092cd84065b2373bb.html">ONNXRuntime</a></li><li class="navelem"><a href="dir_76cc8aa98929073362273945134e215e.html">src</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
   <div class="headertitle"><div class="title">WeaverInterface.cc File Reference</div></div>
 </div><!--header-->
@@ -93,38 +109,25 @@ $(function() {
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for WeaverInterface.cc:</div>
 <div class="dyncontent">
-<div class="center"><img src="WeaverInterface_8cc__incl.png" border="0" usemap="#aaddons_2ONNXRuntime_2src_2WeaverInterface_8cc" loading="lazy" alt=""/></div>
-<map name="aaddons_2ONNXRuntime_2src_2WeaverInterface_8cc" id="aaddons_2ONNXRuntime_2src_2WeaverInterface_8cc">
-<area shape="rect" title=" " alt="" coords="611,5,784,50"/>
-<area shape="rect" href="WeaverInterface_8h.html" title=" " alt="" coords="296,98,534,126"/>
-<area shape="poly" title=" " alt="" coords="620,52,475,96,474,91,625,50"/>
-<area shape="rect" title=" " alt="" coords="558,98,703,126"/>
-<area shape="poly" title=" " alt="" coords="682,49,652,88,649,84,678,52"/>
-<area shape="rect" title=" " alt="" coords="728,98,800,126"/>
-<area shape="poly" title=" " alt="" coords="716,48,746,86,741,85,714,53"/>
-<area shape="rect" title=" " alt="" coords="824,98,904,126"/>
-<area shape="poly" title=" " alt="" coords="742,48,826,91,821,91,741,53"/>
-<area shape="rect" href="ONNXRuntime_8h.html" title=" " alt="" coords="203,174,429,201"/>
-<area shape="poly" title=" " alt="" coords="399,125,347,167,344,162,395,127"/>
-<area shape="rect" title=" " alt="" coords="452,174,574,201"/>
-<area shape="poly" title=" " alt="" coords="433,124,487,165,481,164,432,129"/>
-<area shape="rect" title=" " alt="" coords="5,249,179,277"/>
-<area shape="poly" title=" " alt="" coords="279,202,147,247,145,242,273,201"/>
-<area shape="rect" title=" " alt="" coords="203,249,261,277"/>
-<area shape="poly" title=" " alt="" coords="303,201,260,241,257,237,298,203"/>
-<area shape="rect" title=" " alt="" coords="285,249,347,277"/>
-<area shape="poly" title=" " alt="" coords="318,200,318,235,314,232,314,204"/>
-<area shape="rect" title=" " alt="" coords="371,249,421,277"/>
-<area shape="poly" title=" " alt="" coords="331,199,373,239,368,238,329,204"/>
-<area shape="rect" title=" " alt="" coords="446,249,522,277"/>
-<area shape="poly" title=" " alt="" coords="347,199,443,243,438,243,345,204"/>
-</map>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="WeaverInterface_8cc__incl.svg" width="100%" height="512"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- HTML footer for doxygen 1.9.8-->
 <!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0
-</small></address>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_1233bc0a3e869c10318208e4553a4fcb.html">addons</a></li><li class="navelem"><a href="dir_07c81203795ae4b092cd84065b2373bb.html">ONNXRuntime</a></li><li class="navelem"><a href="dir_76cc8aa98929073362273945134e215e.html">src</a></li><li class="navelem"><a href="WeaverInterface_8cc.html">WeaverInterface.cc</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
 </body>
 </html>

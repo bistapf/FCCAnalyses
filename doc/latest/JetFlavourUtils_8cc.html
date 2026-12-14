@@ -11,6 +11,9 @@
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -22,6 +25,7 @@ MathJax.Hub.Config({
 });
 </script>
 <script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -30,9 +34,11 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="FCC-Circle_Main_RGB_Black.png"/></td>
   <td id="projectalign">
    <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
+   <div id="projectbrief">Common framework for FCC analyses</div>
   </td>
  </tr>
  </tbody>
@@ -50,11 +56,27 @@ $(function() { codefold.init(); });
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 $(function() {
-  initMenu('',true,false,'search.php','Search',false);
+  initMenu('',true,false,'search.php','Search',true);
   $(function() { init_search(); });
 });
 </script>
 <div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('JetFlavourUtils_8cc.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -76,16 +98,7 @@ $(function() {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_6e0068be5112e865040d7f78ac9f7679.html">src</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#namespaces">Namespaces</a> &#124;
-<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">JetFlavourUtils.cc File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -96,32 +109,7 @@ $(function() {
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for JetFlavourUtils.cc:</div>
 <div class="dyncontent">
-<div class="center"><img src="JetFlavourUtils_8cc__incl.png" border="0" usemap="#aanalyzers_2dataframe_2src_2JetFlavourUtils_8cc" loading="lazy" alt=""/></div>
-<map name="aanalyzers_2dataframe_2src_2JetFlavourUtils_8cc" id="aanalyzers_2dataframe_2src_2JetFlavourUtils_8cc">
-<area shape="rect" title=" " alt="" coords="363,5,525,50"/>
-<area shape="rect" href="JetFlavourUtils_8h.html" title=" " alt="" coords="5,98,224,126"/>
-<area shape="poly" title=" " alt="" coords="360,51,183,96,181,91,364,47"/>
-<area shape="rect" href="WeaverInterface_8h.html" title=" " alt="" coords="247,98,486,126"/>
-<area shape="poly" title=" " alt="" coords="426,49,391,89,388,84,421,52"/>
-<area shape="rect" title=" " alt="" coords="488,249,565,277"/>
-<area shape="poly" title=" " alt="" coords="465,48,484,71,500,97,512,133,521,170,528,235,523,232,515,170,507,134,495,99,480,74,464,53"/>
-<area shape="rect" title=" " alt="" coords="560,98,629,126"/>
-<area shape="poly" title=" " alt="" coords="484,48,560,90,555,91,483,53"/>
-<area shape="rect" title=" " alt="" coords="79,174,201,201"/>
-<area shape="poly" title=" " alt="" coords="120,124,133,159,128,159,118,129"/>
-<area shape="poly" title=" " alt="" coords="324,128,196,171,194,166,328,125"/>
-<area shape="rect" href="ONNXRuntime_8h.html" title=" " alt="" coords="248,174,474,201"/>
-<area shape="poly" title=" " alt="" coords="367,124,365,159,361,156,364,128"/>
-<area shape="rect" title=" " alt="" coords="48,249,221,277"/>
-<area shape="poly" title=" " alt="" coords="323,202,190,247,189,242,318,202"/>
-<area shape="rect" title=" " alt="" coords="245,249,304,277"/>
-<area shape="poly" title=" " alt="" coords="348,201,302,242,300,237,343,203"/>
-<area shape="rect" title=" " alt="" coords="327,249,390,277"/>
-<area shape="poly" title=" " alt="" coords="363,200,362,235,357,232,359,204"/>
-<area shape="rect" title=" " alt="" coords="413,249,464,277"/>
-<area shape="poly" title=" " alt="" coords="376,199,416,239,411,238,374,204"/>
-<area shape="poly" title=" " alt="" coords="391,199,486,243,481,243,390,204"/>
-</map>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="JetFlavourUtils_8cc__incl.svg" width="635" height="283"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -140,10 +128,22 @@ Functions</h2></td></tr>
 <tr class="memdesc:ae9eaf58df00029f5b82c0a7bbea67417"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get one specific weight previously computed.  <br /></td></tr>
 </table>
 </div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- HTML footer for doxygen 1.9.8-->
 <!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0
-</small></address>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_6e0068be5112e865040d7f78ac9f7679.html">src</a></li><li class="navelem"><a href="JetFlavourUtils_8cc.html">JetFlavourUtils.cc</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
 </body>
 </html>

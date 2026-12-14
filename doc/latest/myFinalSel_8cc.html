@@ -11,6 +11,9 @@
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -22,6 +25,7 @@ MathJax.Hub.Config({
 });
 </script>
 <script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -30,9 +34,11 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="FCC-Circle_Main_RGB_Black.png"/></td>
   <td id="projectalign">
    <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
+   <div id="projectbrief">Common framework for FCC analyses</div>
   </td>
  </tr>
  </tbody>
@@ -50,11 +56,27 @@ $(function() { codefold.init(); });
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 $(function() {
-  initMenu('',true,false,'search.php','Search',false);
+  initMenu('',true,false,'search.php','Search',true);
   $(function() { init_search(); });
 });
 </script>
 <div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('myFinalSel_8cc.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -76,16 +98,7 @@ $(function() {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_6e0068be5112e865040d7f78ac9f7679.html">src</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#namespaces">Namespaces</a> &#124;
-<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">myFinalSel.cc File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -97,29 +110,7 @@ $(function() {
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for myFinalSel.cc:</div>
 <div class="dyncontent">
-<div class="center"><img src="myFinalSel_8cc__incl.png" border="0" usemap="#aanalyzers_2dataframe_2src_2myFinalSel_8cc" loading="lazy" alt=""/></div>
-<map name="aanalyzers_2dataframe_2src_2myFinalSel_8cc" id="aanalyzers_2dataframe_2src_2myFinalSel_8cc">
-<area shape="rect" title=" " alt="" coords="760,5,917,50"/>
-<area shape="rect" href="myFinalSel_8h.html" title=" " alt="" coords="492,98,686,126"/>
-<area shape="poly" title=" " alt="" coords="775,50,644,95,643,90,770,51"/>
-<area shape="rect" title=" " alt="" coords="779,182,842,210"/>
-<area shape="poly" title=" " alt="" coords="821,49,806,74,794,99,792,116,792,134,801,170,796,167,787,135,786,116,789,97,801,71,817,52"/>
-<area shape="rect" title=" " alt="" coords="804,98,873,126"/>
-<area shape="poly" title=" " alt="" coords="840,48,841,84,836,81,837,52"/>
-<area shape="rect" title=" " alt="" coords="897,98,961,126"/>
-<area shape="poly" title=" " alt="" coords="863,48,906,88,901,87,861,53"/>
-<area shape="rect" title=" " alt="" coords="986,98,1065,126"/>
-<area shape="poly" title=" " alt="" coords="888,48,984,92,979,91,888,53"/>
-<area shape="rect" title=" " alt="" coords="5,182,128,210"/>
-<area shape="poly" title=" " alt="" coords="489,123,327,145,140,176,124,180,122,175,139,171,326,139,494,122"/>
-<area shape="rect" title=" " alt="" coords="152,174,379,218"/>
-<area shape="poly" title=" " alt="" coords="540,126,366,172,365,167,534,127"/>
-<area shape="rect" title=" " alt="" coords="403,182,602,210"/>
-<area shape="poly" title=" " alt="" coords="578,125,528,174,526,169,573,127"/>
-<area shape="rect" title=" " alt="" coords="626,182,755,210"/>
-<area shape="poly" title=" " alt="" coords="606,124,665,173,660,172,605,129"/>
-<area shape="poly" title=" " alt="" coords="634,124,769,171,774,176,769,175,767,176,633,129"/>
-</map>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="myFinalSel_8cc__incl.svg" width="100%" height="468"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -140,10 +131,22 @@ Functions</h2></td></tr>
 <tr class="memitem:a40181d2de5a12033ab4eda7d78630abb" id="r_a40181d2de5a12033ab4eda7d78630abb"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFCCAnalyses_1_1myFinalSel.html#a40181d2de5a12033ab4eda7d78630abb">FCCAnalyses::myFinalSel::get_ave</a> (ROOT::VecOps::RVec&lt; float &gt; in, ROOT::VecOps::RVec&lt; int &gt; ispv, int index)</td></tr>
 </table>
 </div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- HTML footer for doxygen 1.9.8-->
 <!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0
-</small></address>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_6e0068be5112e865040d7f78ac9f7679.html">src</a></li><li class="navelem"><a href="myFinalSel_8cc.html">myFinalSel.cc</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -1,0 +1,25 @@
+var classjetFlavourHelper_1_1JetFlavourHelper =
+[
+    [ "__init__", "classjetFlavourHelper_1_1JetFlavourHelper.html#a28eaa4cf042fc99445d5c305b1137833", null ],
+    [ "define", "classjetFlavourHelper_1_1JetFlavourHelper.html#a0ab17bf37132b0f2e58aad770827f4ce", null ],
+    [ "inference", "classjetFlavourHelper_1_1JetFlavourHelper.html#a18dc5b5d28a75783cc78df8a96d4623b", null ],
+    [ "outputBranches", "classjetFlavourHelper_1_1JetFlavourHelper.html#a06481cb28480d3c058f4cd59bf236c29", null ],
+    [ "bz", "classjetFlavourHelper_1_1JetFlavourHelper.html#a64dbf8aa8423e5a00ef13b0e65ff3b4d", null ],
+    [ "calohits", "classjetFlavourHelper_1_1JetFlavourHelper.html#ad78637649431bea7298024e1222f7bbc", null ],
+    [ "const", "classjetFlavourHelper_1_1JetFlavourHelper.html#a5b9493388fc76f37a5d5f9739ff5c488", null ],
+    [ "definition", "classjetFlavourHelper_1_1JetFlavourHelper.html#a98b24f73c63b06a6c0bcd777a2bd9c96", null ],
+    [ "dndx", "classjetFlavourHelper_1_1JetFlavourHelper.html#af75e76fe5d205c9c9b5a6c7d106675ac", null ],
+    [ "get_weight_str", "classjetFlavourHelper_1_1JetFlavourHelper.html#a19e733b42b02492ade870cc33c20d49b", null ],
+    [ "jet", "classjetFlavourHelper_1_1JetFlavourHelper.html#a4f49d03467e980703f414def2b4e59e7", null ],
+    [ "l", "classjetFlavourHelper_1_1JetFlavourHelper.html#a8c1a87beeb6b1dbbf745f915b3a5f4ec", null ],
+    [ "particle", "classjetFlavourHelper_1_1JetFlavourHelper.html#a8144261158126b558d4cd68669f3cc44", null ],
+    [ "pfcand", "classjetFlavourHelper_1_1JetFlavourHelper.html#a7833ffedc0af292f691889db10fd56fe", null ],
+    [ "pfnh", "classjetFlavourHelper_1_1JetFlavourHelper.html#a54d80bc3df42eedb254d0dce4905a178", null ],
+    [ "pfphoton", "classjetFlavourHelper_1_1JetFlavourHelper.html#afa5909dcce6af67c3cb7fc68667a12b6", null ],
+    [ "pftrack", "classjetFlavourHelper_1_1JetFlavourHelper.html#a4bd520345a53f36a8a1d83cf3ef931f4", null ],
+    [ "scores", "classjetFlavourHelper_1_1JetFlavourHelper.html#a03d8edf0968c8bcbbfc05af186c35637", null ],
+    [ "tag", "classjetFlavourHelper_1_1JetFlavourHelper.html#a028308fd24df1910d4bbc6bf1a89e284", null ],
+    [ "trackerhits", "classjetFlavourHelper_1_1JetFlavourHelper.html#a45d9eb952af26cf5d1645102c4b4722f", null ],
+    [ "trackstate", "classjetFlavourHelper_1_1JetFlavourHelper.html#abc933246af19358d4c31e35c035da1ff", null ],
+    [ "variables", "classjetFlavourHelper_1_1JetFlavourHelper.html#a9d74a76dc715c6ef5a7a9f0aa33669d8", null ]
+];

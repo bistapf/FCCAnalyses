@@ -11,6 +11,9 @@
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -22,6 +25,7 @@ MathJax.Hub.Config({
 });
 </script>
 <script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -30,9 +34,11 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="FCC-Circle_Main_RGB_Black.png"/></td>
   <td id="projectalign">
    <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
+   <div id="projectbrief">Common framework for FCC analyses</div>
   </td>
  </tr>
  </tbody>
@@ -50,11 +56,27 @@ $(function() { codefold.init(); });
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 $(function() {
-  initMenu('',true,false,'search.php','Search',false);
+  initMenu('',true,false,'search.php','Search',true);
   $(function() { init_search(); });
 });
 </script>
 <div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('ReconstructedParticle2MC_8cc.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -76,16 +98,7 @@ $(function() {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_6e0068be5112e865040d7f78ac9f7679.html">src</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#namespaces">Namespaces</a> &#124;
-<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">ReconstructedParticle2MC.cc File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -95,30 +108,7 @@ $(function() {
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for ReconstructedParticle2MC.cc:</div>
 <div class="dyncontent">
-<div class="center"><img src="ReconstructedParticle2MC_8cc__incl.png" border="0" usemap="#aanalyzers_2dataframe_2src_2ReconstructedParticle2MC_8cc" loading="lazy" alt=""/></div>
-<map name="aanalyzers_2dataframe_2src_2ReconstructedParticle2MC_8cc" id="aanalyzers_2dataframe_2src_2ReconstructedParticle2MC_8cc">
-<area shape="rect" title=" " alt="" coords="499,5,696,67"/>
-<area shape="rect" href="ReconstructedParticle2MC_8h.html" title=" " alt="" coords="336,115,540,160"/>
-<area shape="poly" title=" " alt="" coords="551,67,487,109,484,104,547,69"/>
-<area shape="rect" title=" " alt="" coords="563,124,632,151"/>
-<area shape="poly" title=" " alt="" coords="600,66,600,109,596,106,596,70"/>
-<area shape="rect" title=" " alt="" coords="657,124,736,151"/>
-<area shape="poly" title=" " alt="" coords="629,65,675,113,670,112,627,70"/>
-<area shape="rect" title=" " alt="" coords="5,216,68,244"/>
-<area shape="poly" title=" " alt="" coords="333,152,213,176,146,191,81,210,76,212,74,207,80,205,145,186,212,171,338,150"/>
-<area shape="rect" title=" " alt="" coords="92,216,154,244"/>
-<area shape="poly" title=" " alt="" coords="333,160,253,183,167,210,162,212,160,207,165,205,251,178,338,159"/>
-<area shape="rect" title=" " alt="" coords="178,216,300,244"/>
-<area shape="poly" title=" " alt="" coords="393,160,283,212,281,207,388,161"/>
-<area shape="rect" title=" " alt="" coords="324,208,552,252"/>
-<area shape="poly" title=" " alt="" coords="440,158,440,194,436,191,436,162"/>
-<area shape="rect" title=" " alt="" coords="576,216,774,244"/>
-<area shape="poly" title=" " alt="" coords="495,158,629,210,624,210,494,163"/>
-<area shape="rect" title=" " alt="" coords="798,216,928,244"/>
-<area shape="poly" title=" " alt="" coords="540,155,786,205,805,212,800,212,785,210,540,161"/>
-<area shape="rect" title=" " alt="" coords="952,216,1081,244"/>
-<area shape="poly" title=" " alt="" coords="540,155,552,157,661,171,747,178,832,187,941,205,961,212,956,211,940,210,831,192,746,184,660,176,551,162,540,161"/>
-</map>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="ReconstructedParticle2MC_8cc__incl.svg" width="100%" height="493"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -161,10 +151,22 @@ Functions</h2></td></tr>
 <tr class="memdesc:ae79d0f72844901237362d370fd60dd16"><td class="mdescLeft">&#160;</td><td class="mdescRight">return the index of the MC particle that is associated to a given track (via the track-reco association)  <br /></td></tr>
 </table>
 </div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- HTML footer for doxygen 1.9.8-->
 <!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0
-</small></address>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_6e0068be5112e865040d7f78ac9f7679.html">src</a></li><li class="navelem"><a href="ReconstructedParticle2MC_8cc.html">ReconstructedParticle2MC.cc</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
 </body>
 </html>

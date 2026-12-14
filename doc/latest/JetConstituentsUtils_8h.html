@@ -11,6 +11,9 @@
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -22,6 +25,7 @@ MathJax.Hub.Config({
 });
 </script>
 <script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -30,9 +34,11 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="FCC-Circle_Main_RGB_Black.png"/></td>
   <td id="projectalign">
    <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
+   <div id="projectbrief">Common framework for FCC analyses</div>
   </td>
  </tr>
  </tbody>
@@ -50,11 +56,27 @@ $(function() { codefold.init(); });
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 $(function() {
-  initMenu('',true,false,'search.php','Search',false);
+  initMenu('',true,false,'search.php','Search',true);
   $(function() { init_search(); });
 });
 </script>
 <div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('JetConstituentsUtils_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -76,17 +98,7 @@ $(function() {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_cb7b6eb9215e3f84f34d01fe0347dc1b.html">FCCAnalyses</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#namespaces">Namespaces</a> &#124;
-<a href="#typedef-members">Typedefs</a> &#124;
-<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">JetConstituentsUtils.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -108,54 +120,12 @@ $(function() {
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for JetConstituentsUtils.h:</div>
 <div class="dyncontent">
-<div class="center"><img src="JetConstituentsUtils_8h__incl.png" border="0" usemap="#aanalyzers_2dataframe_2FCCAnalyses_2JetConstituentsUtils_8h" loading="lazy" alt=""/></div>
-<map name="aanalyzers_2dataframe_2FCCAnalyses_2JetConstituentsUtils_8h" id="aanalyzers_2dataframe_2FCCAnalyses_2JetConstituentsUtils_8h">
-<area shape="rect" title=" " alt="" coords="954,5,1167,67"/>
-<area shape="rect" title=" " alt="" coords="514,208,637,235"/>
-<area shape="poly" title=" " alt="" coords="951,38,709,43,413,54,273,64,153,77,64,95,35,105,17,117,10,127,8,137,10,147,17,158,40,170,84,180,215,197,366,208,501,217,496,218,366,214,214,202,83,185,38,175,14,162,5,150,3,137,5,125,14,113,32,101,63,90,152,72,273,58,413,48,708,38,956,37"/>
-<area shape="rect" title=" " alt="" coords="28,124,157,151"/>
-<area shape="poly" title=" " alt="" coords="951,41,799,50,603,64,386,86,169,118,151,122,149,117,168,112,386,80,603,58,799,45,956,40"/>
-<area shape="rect" title=" " alt="" coords="181,124,255,151"/>
-<area shape="poly" title=" " alt="" coords="951,38,815,45,643,57,455,80,360,97,268,118,260,120,258,115,267,112,359,92,454,75,643,52,815,40,956,37"/>
-<area shape="rect" title=" " alt="" coords="279,124,376,151"/>
-<area shape="poly" title=" " alt="" coords="951,43,837,53,695,67,541,88,388,118,376,121,374,116,387,112,540,83,694,62,836,48,957,42"/>
-<area shape="rect" title=" " alt="" coords="400,124,490,151"/>
-<area shape="poly" title=" " alt="" coords="951,46,743,72,621,92,501,118,491,121,489,115,500,112,620,86,742,66,956,45"/>
-<area shape="rect" title=" " alt="" coords="513,124,739,151"/>
-<area shape="poly" title=" " alt="" coords="956,61,699,122,698,117,951,62"/>
-<area shape="rect" title=" " alt="" coords="762,124,938,151"/>
-<area shape="poly" title=" " alt="" coords="999,67,892,119,891,114,994,68"/>
-<area shape="rect" title=" " alt="" coords="962,124,1160,151"/>
-<area shape="poly" title=" " alt="" coords="1063,66,1063,109,1059,106,1059,70"/>
-<area shape="rect" title=" " alt="" coords="1842,208,2029,235"/>
-<area shape="poly" title=" " alt="" coords="1168,37,1490,45,1896,60,2088,70,2251,82,2368,96,2404,104,2422,113,2431,125,2433,137,2431,149,2423,162,2404,172,2371,181,2275,197,2045,217,2045,211,2274,191,2370,176,2402,167,2419,158,2426,147,2428,137,2426,127,2419,117,2402,109,2367,102,2251,88,2088,76,1896,66,1490,51,1168,42"/>
-<area shape="rect" title=" " alt="" coords="1394,115,1621,160"/>
-<area shape="poly" title=" " alt="" coords="1168,58,1397,111,1392,111,1167,64"/>
-<area shape="rect" title=" " alt="" coords="1645,124,1839,151"/>
-<area shape="poly" title=" " alt="" coords="1168,48,1383,75,1633,112,1665,120,1659,120,1632,118,1383,81,1168,53"/>
-<area shape="rect" title=" " alt="" coords="1863,124,2026,151"/>
-<area shape="poly" title=" " alt="" coords="1168,41,1476,66,1664,86,1852,112,1880,120,1875,120,1851,118,1663,91,1476,71,1168,46"/>
-<area shape="rect" title=" " alt="" coords="2051,124,2217,151"/>
-<area shape="poly" title=" " alt="" coords="1168,39,1336,47,1553,61,1795,82,2038,112,2068,120,2063,120,2038,118,1795,87,1553,66,1336,52,1168,44"/>
-<area shape="rect" title=" " alt="" coords="2241,124,2408,151"/>
-<area shape="poly" title=" " alt="" coords="1168,37,1366,43,1630,56,1929,78,2229,112,2259,120,2254,120,2228,118,1928,83,1630,61,1366,48,1168,42"/>
-<area shape="rect" href="TrackUtils_8h.html" title=" " alt="" coords="1184,124,1370,151"/>
-<area shape="poly" title=" " alt="" coords="1127,65,1237,117,1232,117,1126,70"/>
-<area shape="poly" title=" " alt="" coords="1219,151,1172,162,885,197,652,217,652,212,884,192,1171,157,1214,152"/>
-<area shape="poly" title=" " alt="" coords="1338,149,1382,157,1620,188,1829,211,1823,211,1619,193,1382,162,1338,154"/>
-<area shape="rect" title=" " alt="" coords="1246,208,1308,235"/>
-<area shape="poly" title=" " alt="" coords="1279,150,1279,194,1275,190,1275,154"/>
-</map>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="JetConstituentsUtils_8h__incl.svg" width="100%" height="481"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
-<div class="center"><img src="JetConstituentsUtils_8h__dep__incl.png" border="0" usemap="#aanalyzers_2dataframe_2FCCAnalyses_2JetConstituentsUtils_8hdep" loading="lazy" alt=""/></div>
-<map name="aanalyzers_2dataframe_2FCCAnalyses_2JetConstituentsUtils_8hdep" id="aanalyzers_2dataframe_2FCCAnalyses_2JetConstituentsUtils_8hdep">
-<area shape="rect" title=" " alt="" coords="5,5,219,67"/>
-<area shape="rect" href="JetConstituentsUtils_8cc.html" title=" " alt="" coords="14,115,210,160"/>
-<area shape="poly" title=" " alt="" coords="114,81,114,116,110,114,110,85"/>
-</map>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="JetConstituentsUtils_8h__dep__incl.svg" width="224" height="166"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="JetConstituentsUtils_8h_source.html">Go to the source code of this file.</a></p>
@@ -265,10 +235,22 @@ Functions</h2></td></tr>
 <tr class="memitem:a92d13ccd7cf2ec103c586fe9ec9fb427" id="r_a92d13ccd7cf2ec103c586fe9ec9fb427"><td class="memItemLeft" align="right" valign="top">rv::RVec&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceFCCAnalyses_1_1JetConstituentsUtils.html#a92d13ccd7cf2ec103c586fe9ec9fb427">FCCAnalyses::JetConstituentsUtils::compute_residue_pz</a> (const rv::RVec&lt; TLorentzVector &gt; &amp;tlv_jet, const rv::RVec&lt; TLorentzVector &gt; &amp;sum_tlv_jcs)</td></tr>
 </table>
 </div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- HTML footer for doxygen 1.9.8-->
 <!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0
-</small></address>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_3d03528d2400acc3fc02bc2b11bada0c.html">analyzers</a></li><li class="navelem"><a href="dir_80d0d0eb77b8b32422d353741e959c30.html">dataframe</a></li><li class="navelem"><a href="dir_cb7b6eb9215e3f84f34d01fe0347dc1b.html">FCCAnalyses</a></li><li class="navelem"><a href="JetConstituentsUtils_8h.html">JetConstituentsUtils.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
 </body>
 </html>

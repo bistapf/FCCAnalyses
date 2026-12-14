@@ -11,6 +11,9 @@
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -22,6 +25,7 @@ MathJax.Hub.Config({
 });
 </script>
 <script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -30,9 +34,11 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="FCC-Circle_Main_RGB_Black.png"/></td>
   <td id="projectalign">
    <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
+   <div id="projectbrief">Common framework for FCC analyses</div>
   </td>
  </tr>
  </tbody>
@@ -50,11 +56,27 @@ $(function() { codefold.init(); });
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 $(function() {
-  initMenu('',true,false,'search.php','Search',false);
+  initMenu('',true,false,'search.php','Search',true);
   $(function() { init_search(); });
 });
 </script>
 <div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('TMVAHelper_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -76,15 +98,7 @@ $(function() {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a href="dir_1233bc0a3e869c10318208e4553a4fcb.html">addons</a></li><li class="navelem"><a href="dir_44afe0fcdf3e76c82cef1208b2318c93.html">TMVAHelper</a></li>  </ul>
-</div>
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">Classes</a>  </div>
   <div class="headertitle"><div class="title">TMVAHelper.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -97,32 +111,12 @@ $(function() {
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for TMVAHelper.h:</div>
 <div class="dyncontent">
-<div class="center"><img src="TMVAHelper_8h__incl.png" border="0" usemap="#aaddons_2TMVAHelper_2TMVAHelper_8h" loading="lazy" alt=""/></div>
-<map name="aaddons_2TMVAHelper_2TMVAHelper_8h" id="aaddons_2TMVAHelper_2TMVAHelper_8h">
-<area shape="rect" title=" " alt="" coords="338,5,585,33"/>
-<area shape="rect" title=" " alt="" coords="5,81,128,109"/>
-<area shape="poly" title=" " alt="" coords="391,36,143,82,142,77,390,31"/>
-<area shape="rect" title=" " alt="" coords="152,81,299,109"/>
-<area shape="poly" title=" " alt="" coords="422,33,282,79,281,73,416,34"/>
-<area shape="rect" title=" " alt="" coords="322,81,448,109"/>
-<area shape="poly" title=" " alt="" coords="450,33,411,73,408,68,445,35"/>
-<area shape="rect" title=" " alt="" coords="472,81,602,109"/>
-<area shape="poly" title=" " alt="" coords="476,31,516,71,510,70,474,36"/>
-<area shape="rect" title=" " alt="" coords="627,81,685,109"/>
-<area shape="poly" title=" " alt="" coords="496,31,615,77,610,77,495,36"/>
-<area shape="rect" title=" " alt="" coords="709,81,771,109"/>
-<area shape="poly" title=" " alt="" coords="515,31,696,80,691,80,514,36"/>
-</map>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="TMVAHelper_8h__incl.svg" width="100%" height="386"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
-<div class="center"><img src="TMVAHelper_8h__dep__incl.png" border="0" usemap="#aaddons_2TMVAHelper_2TMVAHelper_8hdep" loading="lazy" alt=""/></div>
-<map name="aaddons_2TMVAHelper_2TMVAHelper_8hdep" id="aaddons_2TMVAHelper_2TMVAHelper_8hdep">
-<area shape="rect" title=" " alt="" coords="5,5,253,33"/>
-<area shape="rect" href="TMVAHelper_8cc.html" title=" " alt="" coords="41,81,217,126"/>
-<area shape="poly" title=" " alt="" coords="131,47,131,81,127,79,127,51"/>
-</map>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="TMVAHelper_8h__dep__incl.svg" width="259" height="131"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="TMVAHelper_8h_source.html">Go to the source code of this file.</a></p>
@@ -132,10 +126,22 @@ Classes</h2></td></tr>
 <tr class="memitem:tmva_5Fhelper_5Fxgb" id="r_tmva_5Fhelper_5Fxgb"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classtmva__helper__xgb.html">tmva_helper_xgb</a></td></tr>
 </table>
 </div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- HTML footer for doxygen 1.9.8-->
 <!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0
-</small></address>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_1233bc0a3e869c10318208e4553a4fcb.html">addons</a></li><li class="navelem"><a href="dir_44afe0fcdf3e76c82cef1208b2318c93.html">TMVAHelper</a></li><li class="navelem"><a href="TMVAHelper_8h.html">TMVAHelper.h</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
 </body>
 </html>

@@ -11,6 +11,9 @@
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
 <script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
@@ -22,6 +25,7 @@ MathJax.Hub.Config({
 });
 </script>
 <script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -30,9 +34,11 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="FCC-Circle_Main_RGB_Black.png"/></td>
   <td id="projectalign">
    <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
+   <div id="projectbrief">Common framework for FCC analyses</div>
   </td>
  </tr>
  </tbody>
@@ -50,11 +56,27 @@ $(function() { codefold.init(); });
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
 $(function() {
-  initMenu('',true,false,'search.php','Search',false);
+  initMenu('',true,false,'search.php','Search',true);
   $(function() { init_search(); });
 });
 </script>
 <div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classONNXRuntime.html','','classONNXRuntime-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
      onmouseover="return searchBox.OnSearchSelectShow()"
@@ -76,15 +98,7 @@ $(function() {
 </div>
 </div>
 
-</div><!-- top -->
-<div id="doc-content">
 <div class="header">
-  <div class="summary">
-<a href="#pub-types">Public Types</a> &#124;
-<a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pri-methods">Private Member Functions</a> &#124;
-<a href="#pri-attribs">Private Attributes</a> &#124;
-<a href="classONNXRuntime-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">ONNXRuntime Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -93,28 +107,8 @@ $(function() {
 <div class="dynheader">
 Collaboration diagram for ONNXRuntime:</div>
 <div class="dyncontent">
-<div class="center"><img src="classONNXRuntime__coll__graph.png" border="0" usemap="#aONNXRuntime_coll__map" loading="lazy" alt="Collaboration graph"/></div>
-<map name="aONNXRuntime_coll__map" id="aONNXRuntime_coll__map">
-<area shape="rect" title=" " alt="" coords="856,190,971,218"/>
-<area shape="rect" title=" " alt="" coords="491,12,645,57"/>
-<area shape="poly" title=" " alt="" coords="660,26,703,29,748,36,792,49,833,70,863,97,885,130,910,191,905,188,880,132,859,100,830,74,790,54,747,41,702,34,661,32"/>
-<area shape="rect" title=" " alt="" coords="491,82,645,126"/>
-<area shape="poly" title=" " alt="" coords="660,98,746,106,790,116,833,131,854,143,873,158,903,190,898,189,870,162,851,147,831,136,789,121,745,111,660,104"/>
-<area shape="rect" title=" " alt="" coords="498,182,638,226"/>
-<area shape="poly" title=" " alt="" coords="654,201,858,204,853,204,654,207"/>
-<area shape="rect" title=" " alt="" coords="475,328,661,355"/>
-<area shape="poly" title=" " alt="" coords="676,346,715,344,755,338,794,327,830,311,856,290,877,265,904,220,908,217,881,268,860,294,833,315,796,332,756,343,716,349,676,352"/>
-<area shape="rect" title=" " alt="" coords="232,300,319,327"/>
-<area shape="poly" title=" " alt="" coords="334,327,383,337,478,345,472,345,382,342,333,333"/>
-<area shape="rect" title=" " alt="" coords="476,259,660,304"/>
-<area shape="poly" title=" " alt="" coords="334,304,478,291,473,292,335,310"/>
-<area shape="rect" title=" " alt="" coords="5,291,144,336"/>
-<area shape="poly" title=" " alt="" coords="159,311,235,313,229,314,160,316"/>
-<area shape="poly" title=" " alt="" coords="675,280,753,273,831,254,865,237,893,219,898,217,868,241,833,259,754,278,675,286"/>
-<area shape="rect" title=" " alt="" coords="193,216,358,243"/>
-<area shape="poly" title=" " alt="" coords="373,244,478,265,473,265,372,249"/>
-</map>
-<center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classONNXRuntime__coll__graph.svg" width="100%" height="570"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -529,10 +523,22 @@ template&lt;typename T&gt; </div>
 <li>addons/ONNXRuntime/src/<a class="el" href="ONNXRuntime_8cc.html">ONNXRuntime.cc</a></li>
 </ul>
 </div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- HTML footer for doxygen 1.9.8-->
 <!-- start footer part -->
-<hr class="footer"/><address class="footer"><small>
-Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0
-</small></address>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="classONNXRuntime.html">ONNXRuntime</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
 </body>
 </html>
